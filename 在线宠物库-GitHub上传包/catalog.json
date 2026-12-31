@@ -1,0 +1,304 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-31T02:00:12Z",
+  "pets": [
+    {
+      "id": "anya",
+      "name": "阿尼亚",
+      "englishName": "Anya",
+      "aliases": [
+        "anya",
+        "阿尼亚·福杰",
+        "间谍过家家"
+      ],
+      "category": "搞笑",
+      "tags": [
+        "搞笑",
+        "少女",
+        "粉发",
+        "间谍过家家"
+      ],
+      "author": "Xin Chen",
+      "source": "https://github.com/chenxin-dlut/codex-anime-pets/tree/main/pets/anya",
+      "license": "Personal non-commercial fan use",
+      "version": "1.0",
+      "sizeBytes": 274981,
+      "sha256": "f156efa65b65df6ca48a65a8df8b5c08a5b2c5c50d2a79238797baa411608df0",
+      "preview": "previews/anya.webp",
+      "download": "pets/anya.petpack"
+    },
+    {
+      "id": "conan",
+      "name": "江户川柯南",
+      "englishName": "Conan Edogawa",
+      "aliases": [
+        "conan",
+        "柯南",
+        "名侦探柯南"
+      ],
+      "category": "经典",
+      "tags": [
+        "经典",
+        "侦探",
+        "眼镜"
+      ],
+      "author": "Xin Chen",
+      "source": "https://github.com/chenxin-dlut/codex-anime-pets/tree/main/pets/conan",
+      "license": "Personal non-commercial fan use",
+      "version": "1.0",
+      "sizeBytes": 287207,
+      "sha256": "c4d8f0c3ac11ee89561d823357ef5c0f7f5b0dee51bcaee1accb8488a0e20262",
+      "preview": "previews/conan.webp",
+      "download": "pets/conan.petpack"
+    },
+    {
+      "id": "march-7th",
+      "name": "三月七",
+      "englishName": "March 7th",
+      "aliases": [
+        "march7th",
+        "小三月",
+        "星穹铁道"
+      ],
+      "category": "少女",
+      "tags": [
+        "少女",
+        "游戏",
+        "星穹铁道",
+        "粉发"
+      ],
+      "author": "Xin Chen",
+      "source": "https://github.com/chenxin-dlut/codex-anime-pets/tree/main/pets/march-7th",
+      "license": "Personal non-commercial fan use",
+      "version": "1.0",
+      "sizeBytes": 320777,
+      "sha256": "fbd0821111938bf0d21d2e47c5f08c44c88fb10ec82407c67ca592a7ecc908be",
+      "preview": "previews/march-7th.webp",
+      "download": "pets/march-7th.petpack"
+    },
+    {
+      "id": "firefly",
+      "name": "流萤",
+      "englishName": "Firefly",
+      "aliases": [
+        "firefly",
+        "星穹铁道",
+        "萨姆"
+      ],
+      "category": "少女",
+      "tags": [
+        "少女",
+        "游戏",
+        "星穹铁道",
+        "白发"
+      ],
+      "author": "legeling",
+      "source": "https://github.com/legeling/awesome-codex-pet/tree/main/pets/firefly--lingxiaotian",
+      "license": "CC BY-NC 4.0",
+      "version": "1.0",
+      "sizeBytes": 317728,
+      "sha256": "57d1ddaa076ed1d56496c1af20c525d90848f0766196b0237112691841837edc",
+      "preview": "previews/firefly.webp",
+      "download": "pets/firefly.petpack"
+    },
+    {
+      "id": "frieren",
+      "name": "芙莉莲",
+      "englishName": "Frieren",
+      "aliases": [
+        "frieren",
+        "精灵",
+        "魔法使"
+      ],
+      "category": "少女",
+      "tags": [
+        "少女",
+        "精灵",
+        "魔法",
+        "白发"
+      ],
+      "author": "legeling",
+      "source": "https://github.com/legeling/awesome-codex-pet/tree/main/pets/frieren--lingxiaotian",
+      "license": "CC BY-NC 4.0",
+      "version": "1.0",
+      "sizeBytes": 375140,
+      "sha256": "31826f1047b955c50121c5edfbf6d324bdd0ad814d8473f618cfb678cd599cb5",
+      "preview": "previews/frieren.webp",
+      "download": "pets/frieren.petpack"
+    },
+    {
+      "id": "shinchan",
+      "name": "蜡笔小新",
+      "englishName": "Shin-chan",
+      "aliases": [
+        "shinchan",
+        "小新",
+        "野原新之助"
+      ],
+      "category": "搞笑",
+      "tags": [
+        "搞笑",
+        "经典",
+        "小新"
+      ],
+      "author": "Xin Chen",
+      "source": "https://github.com/chenxin-dlut/codex-anime-pets/tree/main/pets/shinchan",
+      "license": "Personal non-commercial fan use",
+      "version": "1.0",
+      "sizeBytes": 278613,
+      "sha256": "0875116babd17467781cb0735d5b91957628382530dde356e5a6e2569dbd0b38",
+      "preview": "previews/shinchan.webp",
+      "download": "pets/shinchan.petpack"
+    },
+    {
+      "id": "jiji",
+      "name": "吉吉猫",
+      "englishName": "Jiji",
+      "aliases": [
+        "jiji",
+        "黑猫",
+        "猫"
+      ],
+      "category": "动物",
+      "tags": [
+        "动物",
+        "黑猫",
+        "可爱"
+      ],
+      "author": "Yena",
+      "source": "https://codex-pets.net/share/jiji",
+      "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+      "version": "1.0",
+      "sizeBytes": 169260,
+      "sha256": "71b6f9b07b367c527f734489022f943629df8f0b5bd7601a5ddd61fd3a9b7239",
+      "preview": "previews/jiji.webp",
+      "download": "pets/jiji.petpack"
+    },
+    {
+      "id": "chiikawa",
+      "name": "吉伊卡哇",
+      "englishName": "Chiikawa",
+      "aliases": [
+        "chiikawa",
+        "吉伊",
+        "小八"
+      ],
+      "category": "动物",
+      "tags": [
+        "动物",
+        "搞笑",
+        "可爱",
+        "白色"
+      ],
+      "author": "godxxy1229",
+      "source": "https://github.com/godxxy1229/chiikawa-codex-pet",
+      "license": "Non-commercial use only. Chiikawa character copyright: Nagano. Character and franchise rights remain with their respective rights holders. No affiliation or endorsement. No license to the underlying character rights is asserted.",
+      "version": "1.0",
+      "sizeBytes": 145022,
+      "sha256": "1490a991418f07d19a92fa2f1e245f48dde9eb0dd86bea7ccc1030095cd0e807",
+      "preview": "previews/chiikawa.webp",
+      "download": "pets/chiikawa.petpack"
+    },
+    {
+      "id": "cinnamoroll",
+      "name": "大耳狗",
+      "englishName": "Cinnamoroll",
+      "aliases": [
+        "cinnamoroll",
+        "玉桂狗",
+        "三丽鸥"
+      ],
+      "category": "动物",
+      "tags": [
+        "动物",
+        "可爱",
+        "白色",
+        "三丽鸥"
+      ],
+      "author": "legeling",
+      "source": "https://github.com/legeling/awesome-codex-pet/tree/main/pets/cinnamoroll--legeling",
+      "license": "Non-commercial use only. Unofficial independently AI-generated fan asset. Character and reference-art rights remain with their respective rights holders; no underlying character or reference-art license is asserted or granted.",
+      "version": "1.0",
+      "sizeBytes": 160175,
+      "sha256": "c11bcc2ed5ac6e292b0fd1e63d26f2950fe257fce5cea02bdc531ba4db54a6fe",
+      "preview": "previews/cinnamoroll.webp",
+      "download": "pets/cinnamoroll.petpack"
+    },
+    {
+      "id": "kuromi",
+      "name": "库洛米",
+      "englishName": "Kuromi",
+      "aliases": [
+        "kuromi",
+        "三丽鸥",
+        "黑色"
+      ],
+      "category": "搞笑",
+      "tags": [
+        "搞笑",
+        "可爱",
+        "黑色",
+        "三丽鸥"
+      ],
+      "author": "legeling",
+      "source": "https://github.com/legeling/awesome-codex-pet/issues/92",
+      "license": "Non-commercial use only. Independently AI-generated community fan art; no source pixels copied.",
+      "version": "1.0",
+      "sizeBytes": 218678,
+      "sha256": "61312bd8c24524ed98fdd59ac71e26cf35aacd1db9d8c7f33fcfc04d13d8f0f5",
+      "preview": "previews/kuromi.webp",
+      "download": "pets/kuromi.petpack"
+    },
+    {
+      "id": "capybara-lulu",
+      "name": "水豚噜噜",
+      "englishName": "Capybara Lulu",
+      "aliases": [
+        "capybara",
+        "水豚",
+        "噜噜"
+      ],
+      "category": "动物",
+      "tags": [
+        "动物",
+        "治愈",
+        "可爱",
+        "水豚"
+      ],
+      "author": "jiushu",
+      "source": "https://codex-pets.net/share/capybara-lulu",
+      "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+      "version": "1.0",
+      "sizeBytes": 257723,
+      "sha256": "6e27ae00e747feac8d0ff3fb057d609633c670d42a3ba901a7f012ab6d9f9bae",
+      "preview": "previews/capybara-lulu.webp",
+      "download": "pets/capybara-lulu.petpack"
+    },
+    {
+      "id": "classic-wukong",
+      "name": "孙悟空",
+      "englishName": "Sun Wukong",
+      "aliases": [
+        "wukong",
+        "齐天大圣",
+        "大圣",
+        "西游记"
+      ],
+      "category": "经典",
+      "tags": [
+        "经典",
+        "西游记",
+        "猴子",
+        "金箍棒"
+      ],
+      "author": "legeling",
+      "source": "https://github.com/legeling/awesome-codex-pet/issues/117",
+      "license": "Independent AI-generated community interpretation; non-commercial use only. Commercial use is prohibited.",
+      "version": "1.0",
+      "sizeBytes": 373965,
+      "sha256": "ae029549b217f2ebc9c9c5f904c37f19e2d8e78005e6c71aae3443dee70a8f4c",
+      "preview": "previews/classic-wukong.webp",
+      "download": "pets/classic-wukong.petpack"
+    }
+  ]
+}
