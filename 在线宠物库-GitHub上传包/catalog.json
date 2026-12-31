@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "updatedAt": "2026-12-31T02:00:12Z",
+  "version": 2,
+  "updatedAt": "2026-12-31T05:50:32Z",
   "pets": [
     {
       "id": "anya",
@@ -299,6 +299,276 @@
       "sha256": "ae029549b217f2ebc9c9c5f904c37f19e2d8e78005e6c71aae3443dee70a8f4c",
       "preview": "previews/classic-wukong.webp",
       "download": "pets/classic-wukong.petpack"
+    },
+    {
+      "id": "acheron",
+      "name": "黄泉",
+      "englishName": "Acheron",
+      "aliases": [
+        "acheron",
+        "黄泉"
+      ],
+      "category": "少女",
+      "tags": [
+        "星穹铁道",
+        "巡海游侠"
+      ],
+      "author": "legeling",
+      "source": "https://github.com/legeling/awesome-codex-pet/tree/main/pets/acheron--lingxiaotian",
+      "license": "CC BY-NC 4.0",
+      "version": "1.0",
+      "sizeBytes": 311814,
+      "sha256": "d621e2ea555895f52f3a647ba34b6db7edadfd91660f251a38937a0dcf56a24d",
+      "preview": "previews/acheron.webp",
+      "download": "pets/acheron.petpack"
+    },
+    {
+      "id": "arlecchino",
+      "name": "阿蕾奇诺",
+      "englishName": "Arlecchino",
+      "aliases": [
+        "arlecchino",
+        "阿蕾奇诺"
+      ],
+      "category": "少女",
+      "tags": [
+        "原神",
+        "愚人众",
+        "仆人"
+      ],
+      "author": "legeling",
+      "source": "https://github.com/legeling/awesome-codex-pet/tree/main/pets/arlecchino--lingxiaotian",
+      "license": "CC BY-NC 4.0",
+      "version": "1.0",
+      "sizeBytes": 300503,
+      "sha256": "bcb83fd296dfb988ae471e91f5651972474afec2eeeda966fbb7bd7d68bb6e4c",
+      "preview": "previews/arlecchino.webp",
+      "download": "pets/arlecchino.petpack"
+    },
+    {
+      "id": "castorice",
+      "name": "遐蝶",
+      "englishName": "Castorice",
+      "aliases": [
+        "castorice",
+        "遐蝶"
+      ],
+      "category": "少女",
+      "tags": [
+        "星穹铁道",
+        "翁法罗斯"
+      ],
+      "author": "legeling",
+      "source": "https://github.com/legeling/awesome-codex-pet/tree/main/pets/castorice--lingxiaotian",
+      "license": "CC BY-NC 4.0",
+      "version": "1.0",
+      "sizeBytes": 409659,
+      "sha256": "c4fcd6dbb388751c361727cb157077f156d5b8d96d219b54d18d46a3ba36f76c",
+      "preview": "previews/castorice.webp",
+      "download": "pets/castorice.petpack"
+    },
+    {
+      "id": "cyrene",
+      "name": "昔涟",
+      "englishName": "Cyrene",
+      "aliases": [
+        "cyrene",
+        "昔涟"
+      ],
+      "category": "少女",
+      "tags": [
+        "星穹铁道",
+        "粉发"
+      ],
+      "author": "legeling",
+      "source": "https://github.com/legeling/awesome-codex-pet/tree/main/pets/cyrene--lingxiaotian",
+      "license": "CC BY-NC 4.0",
+      "version": "1.0",
+      "sizeBytes": 344591,
+      "sha256": "8b53955b6dcf695f374df3bbeea7c36f8a20dba11d2b0f19e390344a740513e9",
+      "preview": "previews/cyrene.webp",
+      "download": "pets/cyrene.petpack"
+    },
+    {
+      "id": "doro",
+      "name": "桃乐丝",
+      "englishName": "Doro",
+      "aliases": [
+        "doro",
+        "桃乐丝"
+      ],
+      "category": "搞笑",
+      "tags": [
+        "胜利女神",
+        "妮姬",
+        "搞笑"
+      ],
+      "author": "legeling",
+      "source": "https://github.com/legeling/awesome-codex-pet/tree/main/pets/doro--lingxiaotian",
+      "license": "CC BY-NC 4.0",
+      "version": "1.0",
+      "sizeBytes": 267877,
+      "sha256": "343cb299a48877fa0a89adf82701efb40248be88761daf9aacc6a689cab57ecc",
+      "preview": "previews/doro.webp",
+      "download": "pets/doro.petpack"
+    },
+    {
+      "id": "furina",
+      "name": "芙宁娜",
+      "englishName": "Furina",
+      "aliases": [
+        "furina",
+        "芙宁娜"
+      ],
+      "category": "少女",
+      "tags": [
+        "原神",
+        "水神",
+        "枫丹"
+      ],
+      "author": "legeling",
+      "source": "https://github.com/legeling/awesome-codex-pet/tree/main/pets/furina--lingxiaotian",
+      "license": "CC BY-NC 4.0",
+      "version": "1.0",
+      "sizeBytes": 290433,
+      "sha256": "9ebe3183d7ff6264ab72f0d16edb0f77175e5c0735c27a27c2c1dbf33fba69c0",
+      "preview": "previews/furina.webp",
+      "download": "pets/furina.petpack"
+    },
+    {
+      "id": "ganyu",
+      "name": "甘雨",
+      "englishName": "Ganyu",
+      "aliases": [
+        "ganyu",
+        "甘雨"
+      ],
+      "category": "少女",
+      "tags": [
+        "原神",
+        "璃月"
+      ],
+      "author": "Xin Chen",
+      "source": "https://github.com/legeling/awesome-codex-pet/tree/main/pets/ganyu--chenxin-dlut",
+      "license": "Personal non-commercial fan use",
+      "version": "1.0",
+      "sizeBytes": 279090,
+      "sha256": "e6e653db998ea67a6140764b8911aeb8d2ca5eb037f923c1e92617b0e20fe820",
+      "preview": "previews/ganyu.webp",
+      "download": "pets/ganyu.petpack"
+    },
+    {
+      "id": "hu-tao",
+      "name": "胡桃",
+      "englishName": "Hu Tao",
+      "aliases": [
+        "hu-tao",
+        "胡桃"
+      ],
+      "category": "少女",
+      "tags": [
+        "原神",
+        "往生堂"
+      ],
+      "author": "legeling",
+      "source": "https://github.com/legeling/awesome-codex-pet/tree/main/pets/hu-tao--lingxiaotian",
+      "license": "CC BY-NC 4.0",
+      "version": "1.0",
+      "sizeBytes": 303966,
+      "sha256": "89db3977d939e3062bd77077c5d4d4df1b467cf5217732db6d0af9a1be965250",
+      "preview": "previews/hu-tao.webp",
+      "download": "pets/hu-tao.petpack"
+    },
+    {
+      "id": "klee",
+      "name": "可莉",
+      "englishName": "Klee",
+      "aliases": [
+        "klee",
+        "可莉"
+      ],
+      "category": "搞笑",
+      "tags": [
+        "原神",
+        "蒙德",
+        "炸弹"
+      ],
+      "author": "Xin Chen",
+      "source": "https://github.com/legeling/awesome-codex-pet/tree/main/pets/klee--chenxin-dlut",
+      "license": "Personal non-commercial fan use",
+      "version": "1.0",
+      "sizeBytes": 303735,
+      "sha256": "fe48b895e326898d5e0cad31052163a9c2ab29272d0fffe7fcdaf836a88e6b95",
+      "preview": "previews/klee.webp",
+      "download": "pets/klee.petpack"
+    },
+    {
+      "id": "nahida",
+      "name": "纳西妲",
+      "englishName": "Nahida",
+      "aliases": [
+        "nahida",
+        "纳西妲"
+      ],
+      "category": "少女",
+      "tags": [
+        "原神",
+        "草神"
+      ],
+      "author": "legeling",
+      "source": "https://github.com/legeling/awesome-codex-pet/tree/main/pets/nahida--lingxiaotian",
+      "license": "CC BY-NC 4.0",
+      "version": "1.0",
+      "sizeBytes": 342347,
+      "sha256": "8fd5e97936e1aa1fa8f60a8d6690f2c008df532c350ebba28e75f1e4371515fd",
+      "preview": "previews/nahida.webp",
+      "download": "pets/nahida.petpack"
+    },
+    {
+      "id": "snoopy",
+      "name": "史努比",
+      "englishName": "Snoopy",
+      "aliases": [
+        "snoopy",
+        "史努比"
+      ],
+      "category": "动物",
+      "tags": [
+        "经典",
+        "狗狗",
+        "花生漫画"
+      ],
+      "author": "legeling",
+      "source": "https://github.com/legeling/awesome-codex-pet/tree/main/pets/snoopy--legeling",
+      "license": "Independent AI-generated unofficial fan interpretation; non-commercial use only. Commercial use is prohibited. Character and reference-art rights remain with their respective owners.",
+      "version": "1.0",
+      "sizeBytes": 188111,
+      "sha256": "896a8fa196b829196a09debf9c7150b85ffdda61e9e9fe4405a9ff711ca7b476",
+      "preview": "previews/snoopy.webp",
+      "download": "pets/snoopy.petpack"
+    },
+    {
+      "id": "yoimiya",
+      "name": "宵宫",
+      "englishName": "Yoimiya",
+      "aliases": [
+        "yoimiya",
+        "宵宫"
+      ],
+      "category": "少女",
+      "tags": [
+        "原神",
+        "稻妻",
+        "烟花"
+      ],
+      "author": "Xin Chen",
+      "source": "https://github.com/legeling/awesome-codex-pet/tree/main/pets/yoimiya--chenxin-dlut",
+      "license": "Personal non-commercial fan use",
+      "version": "1.0",
+      "sizeBytes": 262391,
+      "sha256": "319276cd23c398d0a954792f71e05b66add1eee04f0d92a9ed8803b78ebdafb8",
+      "preview": "previews/yoimiya.webp",
+      "download": "pets/yoimiya.petpack"
     }
   ]
 }
